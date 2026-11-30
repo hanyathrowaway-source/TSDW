@@ -1,0 +1,7 @@
+step,rows_before,rows_after,note
+normalize_whitespace,32833,32833,cells changed: playlist_name=1257
+drop_unidentifiable,32833,32828,5 rows with no track name and no artist
+drop_failed_audio,32828,32827,1 row with placeholder zero audio features
+standardize_artist_names,32827,32827,8 artist cells re-spelled
+parse_release_date,32827,32827,"precision: day=30941, year=1855, month=31"
+flag_label_conflicts,32827,32827,1114 rows flagged (kept)

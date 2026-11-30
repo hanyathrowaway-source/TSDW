@@ -1,0 +1,9 @@
+check,result,detail
+V1 required columns exist,PASS,missing in tracks: none; missing in bridge: none
+V2 data types are correct,PASS,wrong dtype: none; release_date is datetime64[us]
+V3 values satisfy domain constraints,PASS,violations: none
+V4 identifiers are unique where required,PASS,duplicate track_id in tracks: 0; duplicate keys in bridge: 0
+V5 identifying fields are complete,PASS,null cells in track_id/track_name/track_artist: 0
+V6 derived variables are internally consistent,PASS,duration_min matches duration_ms: True; release_year matches date: True; primary_genre appears in the track's playlists: True
+V7 merge preserves intended structure,PASS,"bridge rows=32827, merged rows=32827, bridge rows without a track=0"
+V8 subgenre maps to one genre,PASS,subgenres with more than one genre: 0

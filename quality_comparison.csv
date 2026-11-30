@@ -1,0 +1,6 @@
+indicator,before,after,change
+Completeness of identifying fields (%),99.985,100.0,0.015
+Validity: rows passing all domain rules (%),99.997,100.0,0.003
+Type conformity: release date stored as datetime (%),0.0,100.0,100.0
+Consistency: clean spacing and single artist spelling (%),96.028,100.0,3.972
+Uniqueness: share of distinct track_id in track table (%),86.364,100.0,13.636

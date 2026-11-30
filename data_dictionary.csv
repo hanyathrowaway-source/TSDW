@@ -1,0 +1,44 @@
+variable,table,origin,type,description,expected_values
+track_id,tracks,original,character,Spotify track ID,"22-char string, repeats across playlists"
+track_name,tracks,original,character,Track title,free text
+track_artist,tracks,original,character,Main artist,free text
+track_popularity,tracks,original,integer,Popularity score,"0-100, higher is more popular"
+track_album_id,tracks,original,character,Album ID,22-char string
+track_album_name,tracks,original,character,Album title,free text
+track_album_release_date,tracks,original,character,Album release date,"YYYY-MM-DD, YYYY-MM or YYYY"
+playlist_name,track_playlist,original,character,Playlist title,free text
+playlist_id,track_playlist,original,character,Playlist ID,22-char string
+playlist_genre,track_playlist,original,character,Playlist genre,"edm, latin, pop, r&b, rap, rock"
+playlist_subgenre,track_playlist,original,character,Playlist subgenre,"24 values, each inside one genre"
+danceability,tracks,original,double,Suitability for dancing,0-1
+energy,tracks,original,double,Perceived intensity and activity,0-1
+key,tracks,original,integer,"Estimated key, pitch class","0-11 (0 = C), -1 if not detected"
+loudness,tracks,original,double,Average loudness in dB,typically -60 to 0
+mode,tracks,original,integer,Modality,"1 = major, 0 = minor"
+speechiness,tracks,original,double,Presence of spoken words,0-1 (>0.66 mostly speech)
+acousticness,tracks,original,double,Confidence the track is acoustic,0-1
+instrumentalness,tracks,original,double,Likelihood of no vocals,0-1 (>0.5 instrumental)
+liveness,tracks,original,double,Presence of a live audience,0-1 (>0.8 likely live)
+valence,tracks,original,double,Musical positiveness,0-1
+tempo,tracks,original,double,Estimated tempo in BPM,> 0
+duration_ms,tracks,original,integer,Track length in milliseconds,> 0
+release_date,tracks,derived,datetime,Parsed album release date,"valid date, 1957-2020"
+release_date_precision,tracks,derived,category,Precision of the original date,day / month / year
+release_year,tracks,derived,integer,Year of release_date,1957-2020
+release_decade,tracks,derived,category,Decade of release,e.g. 1990s
+primary_genre,tracks,derived,category,Genre of the playlists the track appears in most often (ties: alphabetical),6 genres
+n_genres,tracks,derived,integer,Number of different genres the track appears under,1-6
+n_playlists,tracks,derived,integer,Number of playlists containing the track,1 or more
+is_multi_genre,tracks,derived,boolean,Track appears under more than one genre,True/False
+duration_min,tracks,derived,double,duration_ms / 60000,> 0
+key_name,tracks,derived,category,Pitch-class name of key,C ... B
+mode_label,tracks,derived,category,major / minor,"major, minor"
+tempo_band,tracks,derived,category,"Tempo grouped: slow <90, moderate 90-120, upbeat 120-140, fast >140",4 values
+popularity_tier,tracks,derived,category,"low <30, medium 30-59, high 60+",3 values
+is_short_track,tracks,derived,boolean,duration under 60 s,True/False
+is_positive_loudness,tracks,derived,boolean,loudness above 0 dB,True/False
+"loudness_z, tempo_z, duration_min_z",tracks,derived,double,"z-scores of loudness, tempo, duration_min","mean 0, sd 1"
+iqr_outlier_count,tracks,derived,integer,Number of audio/duration variables outside the IQR fences,0-10
+is_near_duplicate,tracks,derived,boolean,"Another track_id has the same title, artist and audio fingerprint",True/False
+near_duplicate_extra,tracks,derived,boolean,True for every copy after the first in a near-duplicate group,True/False
+playlist_label_conflict,track_playlist,derived,boolean,Same track and playlist appear with different genre labels,True/False
