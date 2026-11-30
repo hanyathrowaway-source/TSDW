@@ -74,7 +74,9 @@ The pipeline reads only `data/raw/spotify_songs.csv` and rewrites everything in 
 | Member | Student ID | 
 
 |---|---|---|
+
 | George Eldzen Edison | 5052241024 |
+
 | _Member 2 name_ | _NRP_ |
 
 
