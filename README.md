@@ -76,15 +76,10 @@ The pipeline reads only `data/raw/spotify_songs.csv` and rewrites everything in 
 | George Eldzen Edison | 5052241024 | _fill in_ |
 | _Member 2 name_ | _NRP_ | _fill in_ |
 
-Individual contributions are also visible in the commit history.
 
 ## Kaggle notebook
 
 Link: _to be added in Week 16_
-
-## Use of AI tools
-
-An AI assistant (Claude) was used to help draft parts of the code, notebooks and documentation. The group is responsible for reviewing, running and verifying everything submitted.
 
 ## Data source and licence
 
