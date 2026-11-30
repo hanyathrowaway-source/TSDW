@@ -71,10 +71,10 @@ The pipeline reads only `data/raw/spotify_songs.csv` and rewrites everything in 
 
 ## Member contributions
 
-| Member | Student ID | Contribution |
+| Member | Student ID | 
 |---|---|---|
-| George Eldzen Edison | 5052241024 | _fill in_ |
-| _Member 2 name_ | _NRP_ | _fill in_ |
+| George Eldzen Edison | 5052241024 |
+| _Member 2 name_ | _NRP_ |
 
 
 ## Kaggle notebook
